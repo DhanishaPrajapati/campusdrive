@@ -1,0 +1,2 @@
+# Backend API base URL (leave blank or use /api with Vite proxy in local dev)
+VITE_API_URL=http://localhost:5000/api
